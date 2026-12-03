@@ -14,8 +14,9 @@ El análisis, los resultados y las conclusiones están en `P3_Semana2_Autoencode
 | `requirements.txt` | Dependencias del material de la práctica |
 | `data/carracing_data.npz` | Partición de la semana 1: 128 circuitos de entrenamiento (semilla 1488) y 32 de validación (semilla 1314) |
 | `models/encoder_d{32,128}.keras`, `models/decoder_d{32,128}.keras` | Autoencoders planos de la semana 1, para la comparación |
-| `models/encoder_res_d24.keras`, `models/decoder_res_d24.keras` | Autoencoder residual con saltos (generado) |
-| `models/encoder_noskip_d24.keras`, `models/decoder_noskip_d24.keras` | La misma arquitectura sin saltos (generado) |
+| `models/encoder_res_d32.keras`, `models/decoder_res_d32.keras` | Autoencoder residual con saltos, $d=32$ (generado) |
+| `models/encoder_noskip_d32.keras`, `models/decoder_noskip_d32.keras` | La misma arquitectura profunda sin saltos, $d=32$ (generado) |
+| `models/week1_times.json` | Tiempos de entrenamiento de los autoencoders planos de la semana 1 (40 épocas, determinista) |
 | `models/encoder_elegido.keras`, `models/decoder_elegido.keras` | Autoencoder elegido y congelado, para las partes 3 y 4 (generado) |
 | `models/eleccion.json` | Qué modelo se eligió, con qué criterio y con qué scores |
 | `data/latentes_train.npz`, `data/latentes_val.npz` | Latentes por partición: `latents` (N, 96, d) y `actions` (N, 95) (generados) |
@@ -30,7 +31,7 @@ El análisis, los resultados y las conclusiones están en `P3_Semana2_Autoencode
    ```
    jupyter nbconvert --to notebook --execute P3_Semana2_AutoencoderResidual.ipynb
    ```
-3. Semilla global 77, la misma que en la semana 1, con operaciones deterministas activadas: en la misma máquina, dos ejecuciones dan los mismos resultados. Con GPU, la ejecución completa tarda unos 6 minutos.
+3. Semilla global 77, la misma que en la semana 1, con operaciones deterministas activadas: en la misma máquina, dos ejecuciones dan los mismos resultados. Con GPU, la ejecución completa (40 épocas por variante) tarda unos 8 minutos.
 
 ## Usar el autoencoder elegido en las partes siguientes
 
