@@ -12,7 +12,7 @@ El desarrollo, los experimentos (1 paso frente a varios pasos), las curvas por h
 | `metric.py` | `visual_metrics` (score oficial, SSIM, gradiente y MSE) |
 | `dataset.py`, `carracing48.py` | Módulos del entorno y generador de secuencias |
 | `requirements.txt` | Dependencias del material de la práctica |
-| `models/encoder_elegido.keras`, `models/decoder_elegido.keras`, `models/eleccion.json` | Autoencoder elegido y congelado en la Semana 2 (`Plano Semana 1 d=128`; copiado automáticamente desde `../week2/models/`) |
+| `models/encoder_elegido.keras`, `models/decoder_elegido.keras`, `models/eleccion.json` | Autoencoder elegido y congelado en la Semana 2 (`Plano Semana 1 d=128`; copia local incluida en esta carpeta, idéntica a la de la Semana 2: el notebook la carga desde `models/`, directorio que forma parte del .zip entregado) |
 | `models/predictor_lstm_1step.keras` | Predictor LSTM de 1 paso entrenado con *teacher forcing* ($K=1$) (generado) |
 | `models/predictor_lstm_multistep.keras` | Predictor LSTM de 1 paso entrenado de forma autorregresiva ($K=6$) (generado) |
 | `models/predictor_lstm_elegido.keras` | Mejor predictor LSTM según `Score` en validación (horizontes 1–24) (generado) |
@@ -25,7 +25,7 @@ El desarrollo, los experimentos (1 paso frente a varios pasos), las curvas por h
    ```
    pip install -r requirements.txt
    ```
-2. Asegúrate de que la carpeta hermana `../week2/` contiene `data/carracing_data.npz`, `data/latentes_train.npz`, `data/latentes_val.npz` y `models/{encoder_elegido,decoder_elegido}.keras` (o cópialos directamente en `week3/data/` y `week3/models/`).
+2. La carpeta es autosuficiente: `data/` (secuencias y latentes) y `models/` (autoencoder congelado) ya están incluidos.
 3. Abre y ejecuta `P3_Semana3_PredictorRecurrente.ipynb` de principio a fin:
    ```
    jupyter nbconvert --to notebook --execute P3_Semana3_PredictorRecurrente.ipynb

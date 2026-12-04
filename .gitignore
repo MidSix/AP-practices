@@ -19,6 +19,8 @@ __pycache__/
 # Zips entregados (copia comprimida de practicas/)
 entregas/
 
-# Copia local de la entrega original de semana 2 (no se sube)
+# Copia local de semana 2 (no se sube)
 practicas/P3/week2_entregada/
 
+# Copia local de la entrega original de semana 3(no se sube)
+practicas/P3/week3_modificaciones
