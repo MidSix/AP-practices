@@ -9,7 +9,7 @@ El desarrollo, la prueba de causalidad, la comparativa frente a la LSTM de la Se
 | Fichero | Uso |
 |---|---|
 | `P3_Semana4_Transformer.ipynb` | Notebook de la Semana 4 |
-| `transformer_layers.py` | Capas del Transformer causal estilo GPT-2 (`Lab 12`: `Head`, `MultiHeadAttention`, `FeedForward`, `GPTBlock`, `PositionalEmbedding`) registradas con `@keras.saving.register_keras_serializable` |
+| `transformer_layers.py` | Capas del Transformer causal estilo GPT-2 (`Lab 12`: `Head`, `MultiHeadAttention`, `FeedForward`, `GPTBlock`, `PositionalEmbedding`) juntas en el diccionario `CUSTOM_OBJECTS`, que se pasa a `load_model` con `custom_objects` para poder cargar los `.keras` |
 | `metric.py` | `visual_metrics` (score oficial, SSIM, gradiente y MSE) |
 | `dataset.py`, `carracing48.py` | Módulos del entorno y generador de secuencias |
 | `requirements.txt` | Dependencias del material de la práctica |
@@ -18,7 +18,7 @@ El desarrollo, la prueba de causalidad, la comparativa frente a la LSTM de la Se
 | `models/predictor_transformer_elegido.keras` | Predictor Transformer causal de un paso con acciones (generado) |
 | `models/predictor_transformer_noact.keras` | Variante de ablación sin acciones (generado) |
 | `models/config_semana4.json` | Configuración, parámetros, tiempos y métricas por horizonte para la Semana 5 (generado) |
-| `videos/comparativa_{acierto,curva,fallo}.gif` | Vídeos animados a 12 fps (Realidad, LSTM S3, Transformer con acciones, Transformer sin acciones y mapa de error) (generados) |
+| `videos/comparativa_{acierto,mediano,fallo}.gif` | Vídeos animados a 12 fps (Realidad, LSTM S3, Transformer con acciones, Transformer sin acciones y mapa de error) (generados) |
 
 ## Reproducir
 
@@ -26,7 +26,7 @@ El desarrollo, la prueba de causalidad, la comparativa frente a la LSTM de la Se
    ```
    pip install -r requirements.txt
    ```
-2. Asegúrate de que `../week2/data/` contiene `carracing_data.npz`, `latentes_train.npz` y `latentes_val.npz` (o cópialos en `week4/data/`).
+2. Asegúrate de que `week4/data/` contiene `carracing_data.npz`, `latentes_train.npz` y `latentes_val.npz`. El notebook solo busca dentro de `week4/` y da error si falta alguno.
 3. Abre y ejecuta `P3_Semana4_Transformer.ipynb` de principio a fin:
    ```
    jupyter nbconvert --to notebook --execute P3_Semana4_Transformer.ipynb
