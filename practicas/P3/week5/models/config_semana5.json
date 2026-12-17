@@ -1,0 +1,49 @@
+{
+  "estrategia_kaggle": "secuencial",
+  "modelo_kaggle_path": "models/predictor_transformer_elegido.keras",
+  "parametros": {
+    "secuencial": 439001,
+    "conjunta": 441945
+  },
+  "tiempos_entrenamiento_s": {
+    "secuencial": 838.7,
+    "conjunta": 1301.8
+  },
+  "tiempos_inferencia_512x24_s": {
+    "secuencial": 12.199,
+    "conjunta": 1.335
+  },
+  "metricas_validacion": {
+    "baseline": {
+      "score": 0.0969710013789203,
+      "ssim": 0.7609424430849305,
+      "gradient": 0.006739893064462696,
+      "mse": 0.014965145553947573
+    },
+    "suelo_ae": {
+      "score": 0.02224943097568222,
+      "ssim": 0.9462677569128427,
+      "gradient": 0.0037826687040965847,
+      "mse": 0.0005642024927289205
+    },
+    "secuencial": {
+      "score": 0.06336991240090105,
+      "ssim": 0.8443203838000842,
+      "gradient": 0.005490329604673788,
+      "mse": 0.006299753173141932
+    },
+    "conjunta": {
+      "score": 0.07018056650597518,
+      "ssim": 0.8273956525274491,
+      "gradient": 0.005694137584773891,
+      "mse": 0.007518413744814163
+    }
+  },
+  "partida_interactiva": {
+    "seed": 777,
+    "pasos": 48,
+    "frecuencia_hz": 14.62,
+    "score_24": 0.03845681389216719,
+    "score_48": 0.05223435265245039
+  }
+}
