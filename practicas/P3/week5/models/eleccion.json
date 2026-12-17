@@ -1,0 +1,25 @@
+{
+  "modelo_elegido": "Plano Semana 1 d=128",
+  "latent_dim": 128,
+  "encoder": "models/encoder_elegido.keras",
+  "decoder": "models/decoder_elegido.keras",
+  "criterio": "menor Val MSE en validacion (con consistencia en SSIM y Gradient); a menos de un 3 % se prefiere el latente menor",
+  "mse_validacion": {
+    "Residual d=32 (con saltos)": 0.0006115282728417974,
+    "Residual d=32 (sin saltos)": 0.0008654453695725468,
+    "Plano Semana 1 d=32": 0.0006210726093596864,
+    "Plano Semana 1 d=128": 0.0005674612483485654
+  },
+  "scores_validacion": {
+    "Residual d=32 (con saltos)": 0.021128910387248033,
+    "Residual d=32 (sin saltos)": 0.029241035995980613,
+    "Plano Semana 1 d=32": 0.0248497116951742,
+    "Plano Semana 1 d=128": 0.022289338150507983
+  },
+  "capas_perceptuales_disponibles": [
+    "enc_conv1",
+    "enc_conv2",
+    "enc_conv3",
+    "enc_conv4"
+  ]
+}

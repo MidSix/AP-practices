@@ -34,7 +34,7 @@ class Head(tf.keras.layers.Layer):
         self.query = tf.keras.layers.Dense(head_size, use_bias=False)
         self.value = tf.keras.layers.Dense(head_size, use_bias=False)
 
-        # Matriz triangular inferior (causal mask)
+        # Matriz triangular inferior (causal mask). Modificar esto si queremos cambiar que tokens ve cada uno
         self.tril = tf.linalg.band_part(tf.ones((block_size, block_size)), -1, 0)
 
         self.dropout = tf.keras.layers.Dropout(dropout)  # se suele aplicar justo sobre la matrix previa a aplicar softmax
